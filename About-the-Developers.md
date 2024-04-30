@@ -9,4 +9,9 @@ Link to GitHub: https://github.com/Shivaramreddypalla <br>
 strengths: Proficient Android developer with 1.5 years of experience, skilled in Java and Kotlin, excelling in UI/UX design and problem-solving. <br>
 Interests: Passionate about optimizing app performance and user experiences, eager to explore cross-platform development and engage with developer communities.
 
+GitHub UserName: Srinadh1998-hub <br>
+Link to GitHub: https://github.com/Srinadh1998-hub <br>
+strengths: Worked as an Angular developer for 2.8 years, Highly proficient in CSS & JavaScript, Little bit of Knowledge on reactJS. <br>
+Interests: Creating real-time Webpages which are user friendly using AngularJS, Unit testing with Jasmine and karma, Playing Cricket.
+
  
