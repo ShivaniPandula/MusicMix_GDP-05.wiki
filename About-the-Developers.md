@@ -14,4 +14,11 @@ Link to GitHub: https://github.com/Srinadh1998-hub <br>
 strengths: Worked as an Angular developer for 2.8 years, Highly proficient in CSS & JavaScript, Little bit of Knowledge on reactJS. <br>
 Interests: Creating real-time Webpages which are user friendly using AngularJS, Unit testing with Jasmine and karma, Playing Cricket.
 
+GitHub UserName: rajkumarchigurupati <br>
+Link to GitHub: https://github.com/rajkumarchigurupati <br>
+strengths: Worked as a Data analyst for 2 years <br>
+Interests:  Working with Datasets, Creating Apps.
+
+
+
  
