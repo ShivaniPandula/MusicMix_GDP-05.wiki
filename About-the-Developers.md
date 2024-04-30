@@ -1,4 +1,4 @@
-Welcome to the MusicMix_GDP-05 wiki!
+
 GitHub UserName: ShivaniPandula <br>
 Link to GitHub: https://github.com/ShivaniPandula <br>
 strengths: Attention to detail: Being meticulous helps in writing clean, error-free code and debugging. <br>
