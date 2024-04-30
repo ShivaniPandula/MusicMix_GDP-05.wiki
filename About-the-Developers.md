@@ -20,7 +20,7 @@ strengths: Worked as a Data analyst for 2 years <br>
 Interests:  Working with Datasets, Creating Apps.
 
 GitHub UserName: sathvikrdy09-hub <br>
-Link to GitHub: https://github.com/sathvikrdy09-hub <br>
+Link to GitHub: https://github.com/sathvikrdy09 <br>
 strengths: Worked as an SAP Developer 9 months, Highly proficient in Java and Dbms. <br>
 Interests: Creating real-time Applications, Cooking Food and Playing Games.
 
