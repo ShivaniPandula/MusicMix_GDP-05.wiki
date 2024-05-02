@@ -7,6 +7,9 @@
 - **Project Manager:** Srinadh Bokkisam
 
 ## Project Objectives:
+   - Current platforms like Gaana lack certain essential features that could greatly enhance user satisfaction and ease of use. These missing features not only diminish the attractiveness of the platform but also hinder users' ability to discover and enjoy music seamlessly.
+
+## Motivation for solving the problem:
 1. **Enhanced User Experience:** 
    - By providing a seamless and feature-rich music streaming platform, users can enjoy a more satisfying experience. This includes easy access to a vast library of songs, personalized playlists, and curated recommendations, all contributing to a more enjoyable music listening experience.
 
