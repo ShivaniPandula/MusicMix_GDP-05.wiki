@@ -23,7 +23,8 @@
    - By prioritizing secure user authentication, data encryption, and protection against unauthorized access, MusicMix ensures that users' personal information and music preferences are safeguarded. This instills trust in the platform and reassures users that their data is being handled responsibly.
 
 ## Functionality Requirements: 
-- [Link]
+- https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Functional-Requirements-List-(Iteration-1)
+
 
 ## Roles and Responsibilities:
 
