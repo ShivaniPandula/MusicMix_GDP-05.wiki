@@ -3,15 +3,15 @@
 ### Performance:
 
 - **Streaming Efficiency**: Music tracks, albums, and playlists should stream with minimal buffering and playback interruptions, ensuring a smooth listening experience.
-- **Response Time**: User interactions within the application, such as browsing, searching, and playback controls, should have a response time of 1-2 seconds for optimal usability.
+- **Response Time**: User interactions within the application, such as browsing, searching, and playback controls, should have a minimal response time for optimal usability.
 - **Scalability**: The application should be scalable to handle increased traffic and data volume as the user base grows over time.
 
 ### Security:
 
 - **Data Encryption**: All sensitive user data, including personal music preferences and session tokens, must be encrypted both in transit and at rest.
-- **Authentication**: Secure authentication mechanisms should be implemented to protect user accounts from unauthorized access, including robust password hashing and protection against brute force attacks.
-- **Authorization**: Role-based access control should be enforced to ensure that users can only access content and features appropriate to their role or subscription level.
-- **Data Privacy**: Compliance with data protection regulations (e.g., GDPR) to safeguard user privacy and ensure transparent handling of personal data.
+- **Authentication**: Secure authentication mechanisms should be implemented to protect user accounts from unauthorized access, including robust password hashing and protecting it.
+- **Authorization**: Role-based access control should be enforced to ensure that users can only access content and features appropriate to their role.
+- **Data Privacy**: Compliance with data protection regulations  to safeguard user privacy and ensure transparent handling of personal data.
 
 ### Availability:
 
