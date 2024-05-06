@@ -1,4 +1,4 @@
-## Non-Functional Requirements for MusicMix Project
+## Non-Functional Requirements for MusicMix
 
 ### Performance:
 
