@@ -16,15 +16,15 @@
 
 4. **Music Discovery and Playback:**
    - Users MUST have access to a vast library of music content, including tracks, albums, and playlists.
-   - Playback controls for playing music tracks, along with viewing additional details such as album artwork and lyrics, MAY be provided.
+   - Playback controls for playing music tracks, along with viewing additional details such as album artwork, MUST be provided.
 
 5. **Playlist Creation and Management:**
    - Users MUST be able to create personalized playlists by adding tracks from the music library.
-   - They SHOULD have the ability to edit, reorder, and delete playlists, with options for sharing with others.
+   - They MUST have the ability to edit, reorder, and delete playlists, with options for sharing with others.
 
 6. **Social Interaction:**
-   - Users SHOULD be able to follow favorite artists, friends, and influencers to stay updated on their latest releases and activities.
-   - Sharing music, playlists, and recommendations with friends and followers through social media or within the MusicMix community SHOULD be 
+   - Users MUST be able to follow favorite artists, friends, and influencers to stay updated on their latest releases and activities.
+   - Sharing music, playlists, and recommendations with friends and followers through social media or within the MusicMix community MUST be 
      facilitated.
 
 7. **Personalized Recommendations:**
