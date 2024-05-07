@@ -69,4 +69,4 @@
    - The system filters search results based on user-selected criteria (e.g., artist, genre).  
  - **Output:** User sees refined search results matching their criteria.
 
-### Use Case Diagram: https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/usecase%20for%20musicmix.jpg 
+### **[UseCase Diagram]( https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/usecase%20for%20musicmix.jpg)
