@@ -6,4 +6,4 @@
 ## **[Project Charter](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Project-Charter-(Iteration-1))** 
 ## **[Functional Requirements](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Functional-Requirements-List-(Iteration-1))** 
 ## **[Non-functional Requirements](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1))** 
-## **[Use Cases (Iteration 1)]
+## **[Use Cases (Iteration 1)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Use-Cases-(Iteration-1))**
