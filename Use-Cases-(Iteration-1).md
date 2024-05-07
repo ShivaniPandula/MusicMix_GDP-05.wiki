@@ -1,71 +1,71 @@
 ### Use Case 1: User Registration
-**Goal:** A new user wants to register an account on the MusicMix web application.  
-**User Input:** User provides personal information (name, email), chooses a username and password.  
-**System Actions:**
-1. The system validates the user's input data.
-2. The system creates a new user account.  
-**Output:** User receives a confirmation message, and their account is registered.
+ - **Goal:** A new user wants to register an account on the MusicMix web application.  
+ - **User Input:** User provides personal information (name, email), chooses a username and password.  
+ - **System Actions:**
+   - The system validates the user's input data.
+   - The system creates a new user account.
+ - **Output:** User receives a confirmation message, and their account is registered.
 
 ### Use Case 2: User Login
-**Goal:** A registered user wants to log in to their account.  
-**User Input:** User enters their username and password.  
-**System Actions:**
-1. The system verifies the user's credentials.
-2. If valid, the system grants access to the user's account.  
-**Output:** User gains access to their account dashboard.
+ - **Goal:** A registered user wants to log in to their account.  
+ - **User Input:** User enters their username and password.  
+ - **System Actions:**
+   - The system verifies the user's credentials.
+   - If valid, the system grants access to the user's account.  
+ - **Output:** User gains access to their account dashboard.
 
 ### Use Case 3: Music Playback
-**Goal:** A user wants to stream music tracks, albums, or playlists.  
-**User Input:** User selects a song, album, or playlist for playback.  
-**System Actions:**
-1. The system retrieves the selected music content.
-2. The system streams the music with high-quality audio.  
-**Output:** User can listen to the selected music content.
+ - **Goal:** A user wants to stream music tracks, albums, or playlists.  
+ - **User Input:** User selects a song, album, or playlist for playback.  
+ - **System Actions:**
+   - The system retrieves the selected music content.
+   - The system streams the music with high-quality audio. 
+ - **Output:** User can listen to the selected music content.
 
 ### Use Case 4: Playlist Creation
-**Goal:** A user wants to create a personalized playlist.  
-**User Input:** User selects songs to add to a new or existing playlist.  
-**System Actions:**
-1. The system allows the user to create a new playlist or select an existing one.
-2. The system adds the selected songs to the playlist.  
-**Output:** User's playlist is created or updated with the selected songs.
+ - **Goal:** A user wants to create a personalized playlist.  
+ - **User Input:** User selects songs to add to a new or existing playlist.  
+ - **System Actions:**
+   - The system allows the user to create a new playlist or select an existing one.
+   - The system adds the selected songs to the playlist.  
+ - **Output:** User's playlist is created or updated with the selected songs.
 
 ### Use Case 5: Music Discovery
-**Goal:** A user wants to discover new music through curated playlists, radio stations, or recommendations.  
-**User Input:** User explores featured playlists, trending tracks, or genre-based recommendations.  
-**System Actions:**
-1. The system presents curated playlists, trending tracks, and genre-based recommendations.
-2. The system suggests new music based on user preferences and listening history.  
-**Output:** User discovers new music content to explore and enjoy.
+ - **Goal:** A user wants to discover new music through curated playlists, radio stations, or recommendations.  
+ - **User Input:** User explores featured playlists, trending tracks, or genre-based recommendations.  
+ - **System Actions:**
+   - The system presents curated playlists, trending tracks, and genre-based recommendations.
+   - The system suggests new music based on user preferences and listening history.  
+ - **Output:** User discovers new music content to explore and enjoy.
 
 ### Use Case 6: Offline Playback
-**Goal:** A user wants to listen to music without an internet connection.  
-**User Input:** User selects music for offline playback.  
-**System Actions:**
-1. The system allows the user to download selected music content for offline listening.
-2. The system stores downloaded music locally on the user's device.  
-**Output:** User can listen to downloaded music offline, without requiring an internet connection.
+ - **Goal:** A user wants to listen to music without an internet connection.  
+ - **User Input:** User selects music for offline playback.  
+ - **System Actions:**
+   - The system allows the user to download selected music content for offline listening.
+   - The system stores downloaded music locally on the user's device.  
+ - **Output:** User can listen to downloaded music offline, without requiring an internet connection.
 
 ### Use Case 7: Account Settings Update
-**Goal:** A user wants to update their account settings and preferences.  
-**User Input:** User edits their account information, notification settings, or password.  
-**System Actions:**
-1. The system validates and updates the user's account settings.  
-**Output:** User's account settings and preferences are updated successfully.
+ - **Goal:** A user wants to update their account settings and preferences.  
+ - **User Input:** User edits their account information, notification settings, or password.  
+ - **System Actions:**
+   - The system validates and updates the user's account settings.  
+ - **Output:** User's account settings and preferences are updated successfully.
 
 ### Use Case 8: Social Sharing
-**Goal:** A user wants to share music with friends or followers on social media platforms.  
-**User Input:** User selects music content to share and chooses a social media platform.  
-**System Actions:**
-1. The system generates a shareable link or post with the selected music content.
-2. The system posts the shareable link or content to the chosen social media platform.  
-**Output:** User's selected music content is shared with friends or followers on social media.
+ - **Goal:** A user wants to share music with friends or followers on social media platforms.  
+ - **User Input:** User selects music content to share and chooses a social media platform.  
+ - **System Actions:**
+   - The system generates a shareable link or post with the selected music content.
+   - The system posts the shareable link or content to the chosen social media platform.  
+ - **Output:** User's selected music content is shared with friends or followers on social media.
 
 ### Use Case 9: Search and Filtering
-**Goal:** A user wants to search for specific music content and apply filters for refined results.  
-**User Input:** User enters search keywords and selects filtering options.  
-**System Actions:**
-1. The system searches for music content matching the entered keywords.
-2. The system filters search results based on user-selected criteria (e.g., artist, genre).  
-**Output:** User sees refined search results matching their criteria.
+ - **Goal:** A user wants to search for specific music content and apply filters for refined results.  
+ - **User Input:** User enters search keywords and selects filtering options.  
+ - **System Actions:**
+   - The system searches for music content matching the entered keywords.
+   - The system filters search results based on user-selected criteria (e.g., artist, genre).  
+ - **Output:** User sees refined search results matching their criteria.
 
