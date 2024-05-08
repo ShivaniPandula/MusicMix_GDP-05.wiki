@@ -24,7 +24,7 @@
 
 ### Use Case 4: Playlist Creation
  - **Goal:** A user wants to create a personalized playlist.  
- - **User Input:** User selects songs to add to a new or existing playlist.  
+ - **User Input:** User selects songs to add, edit , Delete or existing playlist.  
  - **System Actions:**
    - The system allows the user to create a new playlist or select an existing one.
    - The system adds the selected songs to the playlist.  
