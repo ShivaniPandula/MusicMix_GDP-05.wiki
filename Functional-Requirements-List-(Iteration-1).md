@@ -6,13 +6,13 @@
    - The system SHOULD provide a "Remember Me" option for user convenience during login.
 
 2. **Password Reset:**
-   - The system MUST allow customers to reset their passwords securely.
+   - The system MUST allow user to reset their passwords securely.
    - Password reset emails MUST be sent to the customer's registered email address.
 
-3. **Customer Profile Management:**
-   - The system MUST enable customers to create and update their profiles.
-   - Customers MUST be able to view and edit their personal information (e.g., name, address) in their profiles.
-   - Customers SHOULD be able to upload profile pictures.
+3. **User Profile Management:**
+   - The system MUST enable users to create and update their profiles.
+   - Users MUST be able to view and edit their personal information (e.g., name, address) in their profiles.
+   - Users SHOULD be able to upload profile pictures.
 
 4. **Music Discovery and Playback:**
    - Users MUST have access to a vast library of music content, including Artists, albums, and playlists.
