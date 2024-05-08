@@ -15,7 +15,7 @@
    - Customers SHOULD be able to upload profile pictures.
 
 4. **Music Discovery and Playback:**
-   - Users MUST have access to a vast library of music content, including tracks, albums, and playlists.
+   - Users MUST have access to a vast library of music content, including Artists, albums, and playlists.
    - Playback controls for playing music tracks, along with viewing additional details such as album artwork, MUST be provided.
 
 5. **Playlist Creation and Management:**
