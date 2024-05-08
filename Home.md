@@ -8,3 +8,4 @@
 ### **[Non-functional Requirements](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1))** 
 ### **[Use Cases (Iteration 1)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Use-Cases-(Iteration-1))**
 ### **[List of Proposed Prototypes](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/List-of-Proposed-Prototypes)**
+### **[Data Management Plan( Iteration I)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Data-Management-Plan(-Iteration-I))**
