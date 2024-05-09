@@ -9,6 +9,8 @@ Summary of Data to Store:
 | Email           | User's email address for communication/login. |
 | Password        | Hashed and salted password for authentication.|
 | Gender          | Gender of the Person                          |
+| DOB             | Date of Birth of person                       |
+| PhoneNumber     | Phone Number of a Person                      |
 
 ### Playlist Data
 | Field           | Description                                |
