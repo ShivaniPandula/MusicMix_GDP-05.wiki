@@ -53,6 +53,28 @@ Summary of Data to Store:
 | User Name       | Username of the admin user.                  |
 | Password        | Hashed and salted password for authentication.|
 
+### Song Artist
+| Field           | Description                                   |
+| ----------------|-----------------------------------------------|
+| Song Artist ID  |Unique identifier for each song Artist.         |
+| Song ID         |Unique identifier for each song.                |
+| Artist ID       |Unique identifier for each Artist.              |
+
+### Album Artist
+| Field           | Description                                   |
+| ----------------| ----------------------------------------------|
+| Album Artist    | Name of the Artist in the Album.               |
+| Album ID        | Unique Identifier for each album.              |
+| Artist ID       | Unique identifier for each Artist.             |
+
+### Song Play List
+| Field           | Description                                    |
+| ---------------| ------------------------------------------------|
+| Song Play List ID | Unique identifier for the song playlist.  |
+| Song ID         | Unique identifier for each song.               |
+| Play List ID    | Unique identifier for each playlist.           |
+
+
 ![ER Diagram Last](https://github.com/ShivaniPandula/MusicMix_GDP-05/assets/143038757/04a5a121-a831-403f-b3d7-060af4ce06e1)
 
 # Relationships
