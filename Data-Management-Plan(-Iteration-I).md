@@ -97,7 +97,7 @@ Summary of Data to Store:
 - One-to-Many relationship: Many songs can be performed by one artist.
 - Foreign key: Artist ID in the Song table.
 
-##Artist - SongArtist
+## Artist - SongArtist
 - One-to-Many relationship: An Artiest can Sing many Songs.
 
 ## Album - AlbumArtist
