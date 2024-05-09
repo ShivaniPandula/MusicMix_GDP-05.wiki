@@ -27,7 +27,7 @@ Summary of Data to Store:
 | Song Name       | Name of the song.                               |
 | Album ID        | Foreign key linking to the album the song belongs to.|
 | Artist ID       | Foreign key linking to the artist who performed the song.|
-| Genre ID        | Genre classification of the song.               |
+| Genre           | Genre classification of the song.               |
 | Lyrics          | Text containing the lyrics of the song.         |
 | Duration        | Length of the song in seconds.                  |
 
@@ -44,7 +44,6 @@ Summary of Data to Store:
 | Artist ID       | Unique identifier for each artist.            |
 | Artist Name     | Name of the artist.                           |
 | Bio             | Biography or description of the artist.      |
-| Genre ID        | Genre classification of the artist's music.  |
 
 ### Admin Data
 | Field           | Description                                   |
