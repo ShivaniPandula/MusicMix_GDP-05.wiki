@@ -61,9 +61,11 @@ Summary of Data to Store:
 - One-to-Many relationship: One user can have multiple playlists.
 - Foreign key: User ID in the Playlist table.
 
-## Playlist - Song
-- Many-to-Many relationship: A playlist can contain multiple songs, and a song can belong to multiple playlists.
-- Junction table: Additional table required to manage this relationship.
+## Playlist - SongPlayList
+- one-to-Many relationship: A playlist can contain multiple songs, and a song can belong to multiple playlists.
+
+## Song - SongPlayList
+ - One-to-Many relationship: A song can be in multiple SongPlayList and a Song can belong 
 
 ## Song - Album
 - Many-to-One relationship: Many songs can belong to one album.
