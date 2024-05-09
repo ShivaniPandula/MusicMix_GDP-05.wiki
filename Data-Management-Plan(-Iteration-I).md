@@ -17,6 +17,7 @@ Summary of Data to Store:
 |-----------------|--------------------------------------------|
 | Playlist ID     | Unique identifier for each playlist.       |
 | User ID         | Foreign key linking to the playlist creator.|
+| Details         | Details of the Playlist.                   |
 
 ### Song Data
 | Field           | Description                                     |
