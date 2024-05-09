@@ -52,8 +52,7 @@ Summary of Data to Store:
 | User Name       | Username of the admin user.                  |
 | Password        | Hashed and salted password for authentication.|
 
-![Er Diagram final](https://github.com/ShivaniPandula/MusicMix_GDP-05/assets/143038757/3d669f28-2fbc-4171-a72a-3cd7b8f3c819)
-
+![ER Diagram Last](https://github.com/ShivaniPandula/MusicMix_GDP-05/assets/143038757/04a5a121-a831-403f-b3d7-060af4ce06e1)
 
 # Relationships
 
