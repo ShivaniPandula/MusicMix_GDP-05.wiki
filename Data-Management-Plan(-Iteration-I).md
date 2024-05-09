@@ -36,7 +36,6 @@ Summary of Data to Store:
 |-----------------|-------------------------------------------------|
 | Album ID        | Unique identifier for each album.               |
 | Album Name      | Name of the album.                               |
-| Artist ID       | Foreign key linking to the artist who created the album.|
 | Release Date    | Date when the album was released.               |
 
 ### Artist Data
