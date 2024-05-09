@@ -69,4 +69,21 @@
    - The system filters search results based on user-selected criteria (e.g., artist, genre).  
  - **Output:** User sees refined search results matching their criteria.
 
+### Use Case 10: Admin User Management
+ - **Goal:** An administrator wants to delete a user account that is no longer needed in the system.
+ - **User Input:** Administrator accesses the user management section and selects the user account to be deleted.
+ - **System Actions:**
+   - The system prompts the administrator to confirm the deletion action to prevent accidental removal.
+   - The system removes the selected user account from the database, including any associated permissions and access rights.
+ - **Output:** The administrator receives confirmation that the user account has been successfully deleted from the system, and the user will no longer be able to log in or access any resources.
+
+### Use Case 11: Admin Content Management
+ - **Goal:** An administrator needs to manage the music content in the application.
+ - **User Input:** Administrator accesses the music management section in the admin dashboard.
+ - **System Actions:**
+   - The system provides options for adding, deleting, or editing music content, including tracks, albums, and playlists.
+ - **Output:**The administrator receives confirmation of successful actions, ensuring that the music content in the application is effectively managed according to their requirements.
+
+
+
 ### [UseCase Diagram]( https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/usecase%20for%20musicmix.jpg)
