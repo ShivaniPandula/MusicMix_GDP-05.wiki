@@ -74,7 +74,7 @@ Summary of Data to Store:
 | Play List ID    | Unique identifier for each playlist.           |
 
 
-![ER Diagram Last](https://github.com/ShivaniPandula/MusicMix_GDP-05/assets/143038757/04a5a121-a831-403f-b3d7-060af4ce06e1)
+![ER Diagram Finalll](https://github.com/ShivaniPandula/MusicMix_GDP-05/assets/143038757/a443ecd5-dc1e-4183-b0e0-970cf6cd42fa)
 
 # Relationships
 
