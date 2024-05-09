@@ -5,6 +5,7 @@ Summary of Data to Store:
 | Field           | Description                                   |
 |-----------------|-----------------------------------------------|
 | User ID         | Unique identifier for each user.              |
+| Song ID         | Unique identifier for each song               |
 | Username        | User's chosen username for the platform.      |
 | Email           | User's email address for communication/login. |
 | Password        | Hashed and salted password for authentication.|
