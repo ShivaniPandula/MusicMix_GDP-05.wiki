@@ -93,13 +93,19 @@ Summary of Data to Store:
 - Many-to-One relationship: Many songs can belong to one album.
 - Foreign key: Album ID in the Song table.
 
-## Song - Artist
-- Many-to-Many relationship: Many songs can be performed by one artist.
+## Song - SongArtist
+- One-to-Many relationship: Many songs can be performed by one artist.
 - Foreign key: Artist ID in the Song table.
 
-## Album - Artist
-- Many-to-Many relationship: One album is created by one artist.
+##Artist - SongArtist
+- One-to-Many relationship: An Artiest can Sing many Songs.
+
+## Album - AlbumArtist
+- One-to-Many relationship: One album can be created by Many artist.
 - Foreign key: Artist ID in the Album table.
+
+## Artist - AlbumArtist
+- one-to-Many relationship: one Artist Can be in many in AlbumArtist Table.
 
 # Initial Plans to Secure Data
 
