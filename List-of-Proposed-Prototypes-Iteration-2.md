@@ -12,7 +12,6 @@
 3. **Homepage with Music Categories Prototype:**
    - Design of the homepage layout displaying music categories.
    - Sample music category cards and navigation.
-   - Featured playlists or albums section.
 
 4. **Music Search and Listing Prototype:**
    - Mockups for the music search bar and search results.
