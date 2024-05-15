@@ -12,6 +12,6 @@
 ### **[Updated UseCases (iteration I)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Updated-Use-Cases-(Iteration-1))**
 ### **[Functional Requirements List (Iteration 2)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Functional-Requirements-List-(Iteration-2))**
 ### **[Use Cases (Iteration 2)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Use-Cases-(Iteration-2))**
-### **Problem Statement (Draft-2)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Problem-Statement-(Draft-2))**
+### **[Problem Statement (Draft-2)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Problem-Statement-(Draft-2))**
 
 
