@@ -92,3 +92,4 @@
  - **Output:** Users feel heard and valued as their feedback is acknowledged and addressed by the MusicMix platform administrators, leading to improvements and enhancements based on user input.
  
 
+![Usecase iteration 2 diagram](https://github.com/ShivaniPandula/MusicMix_GDP-05/assets/142836016/1962db6d-7fa1-443f-b331-036a26197823)
