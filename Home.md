@@ -14,5 +14,6 @@
 ### **[List of Proposed Prototypes (Iteration 2)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/List-of-Proposed-Prototypes-Iteration-2)**
 ### **[Use Cases (Iteration 2)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Use-Cases-(Iteration-2))**
 ### **[Problem Statement (Draft-2)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Problem-Statement-(Draft-2))**
+### **[Data Management Plan (Iteration 2)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Data-Management-Plan-(Iteration-2))**
 
 
