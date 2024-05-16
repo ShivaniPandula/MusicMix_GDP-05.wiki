@@ -1,1 +1,1 @@
-Software requirements specification (SRS): https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Software-requirements-specification-(SRS)
+[Software requirements specification (SRS)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Software-requirements-specification-(SRS))
