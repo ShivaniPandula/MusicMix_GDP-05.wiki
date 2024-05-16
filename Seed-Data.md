@@ -1,8 +1,6 @@
 ### [Music Mix SQL File](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/music_mix.sql)
 
-Instructions for loading the test data into the database:
-
-## Loading Test Data Instructions
+## Instructions for loading the test data into the database:
 
 ### Clone the Repository
 
