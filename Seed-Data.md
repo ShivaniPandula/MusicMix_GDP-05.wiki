@@ -6,8 +6,8 @@
 
 Ensure you have the latest version of the repository cloned on your local machine:
 
-`git clone https://github.com/ShivaniPandula/MusicMix_GDP-05.git
-cd MusicMix_GDP-05`
+`git clone https://github.com/ShivaniPandula/MusicMix_GDP-05.git`
+`cd MusicMix_GDP-05`
 
 ### Database Setup
 
