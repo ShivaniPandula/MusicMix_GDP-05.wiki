@@ -20,7 +20,7 @@ Create a new database for testing:
 
 ### Import the Schema: Import the SQL schema file to set up the necessary tables:
 
-`mysql -u your_username -p musicmix_test < schema.sql`
+`mysql -u your_username -p musicmix_test < music_mix.sql`
 
 Replace your_username with your MySQL username. You will be prompted to enter your MySQL password after running this command.
 
