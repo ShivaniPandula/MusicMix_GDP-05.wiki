@@ -5,6 +5,7 @@
 - Sayendranadh Chowdary Devabhaktineni
 - Rajkumar Chigurupati
 - Sathvik Cheruku
+- Professor Dr Mark Chai
 
 ## Meeting agenda
 - Discussing about the research Paper on topic Federated Learning for Privacy-Preserving AI
