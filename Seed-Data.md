@@ -20,13 +20,7 @@ Create a new database for testing:
 
 ### Run the SQL Queries:
 
-```-- Create the database (assuming it's not already created)
-CREATE DATABASE music_mix;
-
--- Use the created database
-USE music_mix;
-
--- Create User table
+```-- Create User table
 CREATE TABLE User (
     UserId INT PRIMARY KEY,
     SongId INT,
@@ -179,7 +173,8 @@ INSERT INTO Feedback (FeedbackID, FeedbackText, UserId) VALUES
 
 ### Verify the Data: Run SELECT queries to confirm that the data has been successfully entered into the tables:
 
-```SELECT * FROM User;
+```
+SELECT * FROM User;
 SELECT * FROM Playlist;
 SELECT * FROM Song;
 SELECT * FROM Album;
