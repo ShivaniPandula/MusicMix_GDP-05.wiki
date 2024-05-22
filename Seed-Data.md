@@ -20,7 +20,8 @@ Create a new database for testing:
 
 ### Run the SQL Queries:
 
-```-- Create User table
+```
+-- Create User table
 CREATE TABLE User (
     UserId INT PRIMARY KEY,
     SongId INT,
