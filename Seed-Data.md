@@ -1,4 +1,4 @@
-### [Music Mix SQL File](https://github.com/ShivaniPandula/MusicMix_GDP-05/tree/main/final_submission/demo)
+### [Music Mix SQL File](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/final_submission/demo/music_mix.sql)
 
 ## Instructions for loading the test data into the database:
 
