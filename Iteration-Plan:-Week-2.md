@@ -25,4 +25,4 @@
 - **Review Sessions**: Schedule regular review sessions where each member presents the completed tasks, demonstrating functionality and gathering feedback.
 - **Unit Tests**: Ensure unit tests are written for the backend processes triggered by the UI.
 - **Design Walkthroughs**: Conduct walkthroughs of the UI designs, ensuring they meet the requirements and user experience goals.
-- **User Testing**: Perform user testing for UI components, focusing on usability, responsiveness, and visual appeal across different devices and screen sizes.
+- **User Testing**: Perform user testing for UI components, focusing on usability, responsiveness, and visual appeal across different devices and screen sizes..
