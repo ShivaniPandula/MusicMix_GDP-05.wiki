@@ -19,7 +19,7 @@ Discuss about the iteration plan and improvements need to be done on album artwo
 ### Specific questions asked and Specific answers given
 
 - **Client Question:** What is the Weekly Progress and Instructed The add Task Which are related in Project Functional Requirements.  
-  - **Srinadh:** We are working on Playlist of the Application and We will Include the task information related to Functional requirements.
+  - **Srinadh Bokkisam:** We are working on Playlist of the Application and We will Include the task information related to Functional requirements.
 
 - **Client Question:** Which part of Functional Requirements are you working on?  
   - **Shivaram Reddy Palla:** I am working on UI Playlist part.
