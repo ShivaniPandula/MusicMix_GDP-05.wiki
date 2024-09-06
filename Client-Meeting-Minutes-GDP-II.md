@@ -6,7 +6,7 @@
   - Shivani Goud Pandula
   - Shivaram Reddy Palla
   - Srinadh Bokkisam
-  - Satwik Reddy Cheruku
+  - Sathvik Reddy Cheruku
   - RajKumar Chigurupati
   - Sayendranadh Chowdary Devabhaktineni
   
