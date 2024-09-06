@@ -1,4 +1,3 @@
-# Iteration Plan - Week 3
 
 ## What tasks from the previous iteration plan did not get completed? Why did they not get completed?
 
