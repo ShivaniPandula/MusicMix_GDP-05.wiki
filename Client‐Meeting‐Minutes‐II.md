@@ -1,4 +1,3 @@
-# Client Meeting Minutes II
 
 ### Who was present
 - Shivani Goud Pandula
