@@ -22,7 +22,7 @@ Discuss about the iteration plan and improvements need to be done on album artwo
   - **Srinadh Bokkisam:** We are working on Playlist of the Application and We will Include the task information related to Functional requirements.
 
 - **Client Question:** Which part of Functional Requirements are you working on?  
-  - **Shivaram Reddy Palla:** I am working on UI Playlist part.
+  - **Shivaram Reddy Palla:** I am working on UI profile Management.
 
 - **Client Question:** Any questions?  
   - **Shivaram Reddy Palla:** No Questions.
