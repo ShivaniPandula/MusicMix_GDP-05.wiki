@@ -19,3 +19,4 @@
 ### **[Seed Data](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Seed-Data)**
 ### **[Client Meeting Minutes II](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Client-Meeting-Minutes-II)**
 ### **[Iteration Plan: Week 2](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Iteration-Plan:-Week-2)**
+### **[Client-Meeting-Minutes-GDP-II](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Client-Meeting-Minutes-GDP-II)**
