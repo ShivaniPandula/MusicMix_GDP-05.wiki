@@ -17,6 +17,6 @@
 ### **[Data Management Plan (Iteration 2)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Data-Management-Plan-(Iteration-2))**
 ### **[Software requirements specification (SRS)](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Software-requirements-specification-(SRS))**
 ### **[Seed Data](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Seed-Data)**
-### **[Client Meeting Minutes II](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Client-Meeting-Minutes-II)**
+### **[Client Meeting Minutes II](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Client%E2%80%90Meeting%E2%80%90Minutes%E2%80%90II)**
 ### **[Iteration Plan: Week 2](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Iteration-Plan:-Week-2)**
 ### **[Client-Meeting-Minutes-GDP-II](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Client-Meeting-Minutes-GDP-II)**
