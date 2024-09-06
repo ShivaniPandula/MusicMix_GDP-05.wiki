@@ -9,7 +9,7 @@
   - Satwik Reddy Cheruku
   - RajKumar Chigurupati
   - Sayendranadh Chowdary Devabhaktineni
-  - **Professor:** Dr. Mark Chai
+  
 
 ### Meeting Agenda
 Discuss about the iteration plan and improvements need to be done on album artwork, track details, and the UI for editing and deleting playlists in the music player UI.
@@ -28,10 +28,10 @@ Discuss about the iteration plan and improvements need to be done on album artwo
   - **Shivaram Reddy Palla:** No Questions.
 
 - **Client Question:** What is Wire Frame? 
-  - **Sathvik:** Wire Frame  is basically used to layout to Build UI based on the idea. In the application, we mostly working on how the UI should look
+  - **Sathvik Cheruku:** Wire Frame  is basically used to layout to Build UI based on the idea. In the application, we mostly working on how the UI should look
 
 - **Client Question:** Work on Functional Requirements. Any questions?  
-  - **Sathvik:** Yeah, we will work on it.
+  - **Sathvik Cheruku:** Yeah, we will work on it.
 
 - **Client Question:** Which cycle are you working on?  
   - **Shivani Goud Pandula:** I am working on Application Development based on Functional Requirements.
