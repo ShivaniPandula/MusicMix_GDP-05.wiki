@@ -20,3 +20,4 @@
 ### **[Client Meeting Minutes II](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Client%E2%80%90Meeting%E2%80%90Minutes%E2%80%90II)**
 ### **[Iteration Plan: Week 2](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Iteration-Plan:-Week-2)**
 ### **[Client-Meeting-Minutes-GDP-II](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Client-Meeting-Minutes-GDP-II)**
+### **[Iteration-Plan: Week 3](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Iteration-Plan-%E2%80%90-Week-3)**
