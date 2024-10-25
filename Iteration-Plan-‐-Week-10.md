@@ -25,11 +25,11 @@ New tasks will be introduced to continue progressing on the project.
 | S.No | Team Member                          | Task                                                                 | Verification                                                                                                     |
 |------|--------------------------------------|----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
 | 1    | Srinadh Bokkisam                     | Task1: Work on the download functionality                           | Verify the songs are downloaded manually.                                                                        |
-| 2    | Shivaram Reddy Palla                 | Task1: Create a functionality to delete songs through admin dashboard | Test that the song name and other details are shown in the user.                                                 |
+| 2    | Shivaram Reddy Palla                 | Functionality Should have the details for latest releases and updates in another separate tab. | Test Manually the latest releases                                                                 |
 | 3    | Shivani Goud Pandula                 | Task1: Create a functionality to delete Users through admin dashboard | Test manually by deleting the user.                                                                              |
 | 4    | Sathvik Reddy Cheruku                | Task1: Work on the user documentation.                               | Check the document manually.                                                                                     |
 | 5    | Sayendranadh Chowdary Devabhaktineni | Task1: Functionality to share favorite artists, friends.             | Test the functionality manually does the screen have the like,share and can able to share the list.              |
-| 6    | RajKumar Chigurupati                 | Task1: Functionality Should have the details for latest releases and updates in another separate tab. | Test Manually the latest releases                                                                 |
+| 6    | RajKumar Chigurupati                 | Task1: Create a functionality to delete songs through admin dashboard  | Test that the song name and other details are shown in the user.                                                 |
 
 ---
 
