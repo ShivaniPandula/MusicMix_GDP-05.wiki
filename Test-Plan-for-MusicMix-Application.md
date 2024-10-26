@@ -92,10 +92,10 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 
 | Requirement | Test Case Description                            | Test Type | Person Responsible   | Completed        |
 |-------------|---------------------------------------------------|-----------|----------------------|------------------|
-| FR 1.1      | Test user registration with valid input           | API       | Shivani Goud Pandula  | October 25, 2024 |
-| FR 1.1      | Handle errors for incomplete registration fields  | Unit      | Shivaram Reddy Palla  | October 27, 2024 |
-| FR 1.2      | Verify login functionality with valid credentials | API       | Srinadh Bokkisam      | October 28, 2024 |
-| FR 1.2      | Test login with incorrect credentials             | API       | Sayendranadh Chowdary | October 28, 2024 |
+| FR 1.1      | Test user registration with valid input           | API       | Shivani Goud Pandula  | November 10, 2024 |
+| FR 1.1      | Handle errors for incomplete registration fields  | Unit      | Shivaram Reddy Palla  |  November 11, 2024 |
+| FR 1.2      | Verify login functionality with valid credentials | API       | Srinadh Bokkisam      |  November 11, 2024 |
+| FR 1.2      | Test login with incorrect credentials             | API       | Sayendranadh Chowdary |  November 11, 2024 |
 | FR 1.3      | Validate "Remember Me" option                     | UI        | Rajkumar Chigurupati  | November 15, 2024 |
 
 ### 2. Password Reset
