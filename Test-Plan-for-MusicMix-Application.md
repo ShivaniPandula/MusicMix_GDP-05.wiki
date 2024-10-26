@@ -94,8 +94,8 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 |-------------|---------------------------------------------------|-----------|----------------------|------------------|
 | FR 1.1      | Test user registration with valid input           | API       | Shivani Goud Pandula  | November 10, 2024 |
 | FR 1.1      | Handle errors for incomplete registration fields  | Unit      | Shivaram Reddy Palla  |  November 11, 2024 |
-| FR 1.2      | Verify login functionality with valid credentials | API       | Srinadh Bokkisam      |  November 11, 2024 |
-| FR 1.2      | Test login with incorrect credentials             | API       | Sayendranadh Chowdary |  November 11, 2024 |
+| FR 1.2      | Verify login functionality with valid credentials | Unit       | Srinadh Bokkisam      |  November 11, 2024 |
+| FR 1.2      | Test login with incorrect credentials             | Unit       | Sayendranadh Chowdary |  November 11, 2024 |
 | FR 1.3      | Validate "Remember Me" option                     | UI        | Rajkumar Chigurupati  | November 15, 2024 |
 
 ### 2. Password Reset
@@ -110,8 +110,8 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 | Requirement | Test Case Description                             | Test Type | Person Responsible   | Completed        |
 |-------------|----------------------------------------------------|-----------|----------------------|------------------|
 | FR 3.1      | Test profile creation and updating                 | Unit      | Shivani Goud Pandula  | November 27, 2024 |
-| FR 3.2      | Test editing of personal information               | UI        | Rajkumar Chigurupati  | November 28, 2024 |
-| FR 3.3      | Verify profile picture upload functionality        | UI        | Srinadh Bokkisam      | November 29, 2024 |
+| FR 3.2      | Test editing of personal information               | Unit        | Rajkumar Chigurupati  | November 28, 2024 |
+| FR 3.3      | Verify profile picture upload functionality        | API        | Srinadh Bokkisam      | November 29, 2024 |
 
 ### 4. Music Discovery and Playback
 
@@ -125,20 +125,21 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 
 | Requirement | Test Case Description                             | Test Type | Person Responsible    | Completed        |
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 5.1      | Test playlist creation functionality               | UI        | Srinadh Bokkisam       | November 22, 2024  |
-| FR 5.2      | Test playlist editing and reordering               | UI        | Rajkumar Chigurupati   | November 23, 2024  |
+| FR 5.1      | Test playlist creation functionality               | Unit        | Srinadh Bokkisam       | November 22, 2024  |
+| FR 5.2      | Test playlist editing                              | Unit        | Rajkumar Chigurupati   | November 23, 2024  |
 | FR 5.3      | Test playlist sharing feature                      | API       | Sathvik Cheruku        | November 24, 2024  |
 
 ### 6. Social Interaction
 
 | Requirement | Test Case Description                             | Test Type | Person Responsible     | Completed        |
 |-------------|----------------------------------------------------|-----------|------------------------|------------------|
-| FR 6.1      | Test following artists/friends                     | UI        | Sayendranadh Chowdary   | November 25, 2024  |
-| FR 6.2      | Test sharing music and playlists                   | API       | Shivani Goud Pandula    | November 26, 2024  |
+| FR 6.1      | Test following artists                             | API        | Sayendranadh Chowdary   | November 25, 2024  |
+| FR 6.2      | Test sharing music                                 | API       | Shivani Goud Pandula    | November 26, 2024  |
+| FR 6.3      | Test sharing like/dislike                                 | API       | Shivani Goud Pandula    | November 27, 2024  |
 
 ### 7. Personalized Recommendations
 
 | Requirement | Test Case Description                             | Test Type | Person Responsible    | Completed        |
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 7.1      | Verify personalized recommendations based on user behavior | API   | Shivaram Reddy Palla  | November 27, 2024  |
+| FR 7.1      | Verify personalized recommendations based on user behavior | Unit   | Shivaram Reddy Palla  | November 27, 2024  |
 | FR 7.2      | Verify curated playlists for genres                | API       | Sathvik Cheruku        | November 28, 2024  |
