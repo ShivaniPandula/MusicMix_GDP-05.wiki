@@ -134,7 +134,7 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 | Requirement | Test Case Description                             | Test Type | Person Responsible     | Completed        |
 |-------------|----------------------------------------------------|-----------|------------------------|------------------|
 | FR 6.1      | Test following artists/friends                     | UI        | Sayendranadh Chowdary   | November 25, 2024  |
-| FR 6.2      | Test sharing music and playlists                   | API       | Shivani Goud Pandula    | November 6, 2024  |
+| FR 6.2      | Test sharing music and playlists                   | API       | Shivani Goud Pandula    | November 26, 2024  |
 
 ### 7. Personalized Recommendations
 
