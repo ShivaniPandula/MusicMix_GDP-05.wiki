@@ -119,26 +119,26 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|
 | FR 4.1      | Test music library access                          | API       | Sayendranadh Chowdary  | November 30, 2024 |
 | FR 4.2      | Verify playback controls                           | UI        | Sathvik Cheruku        | November 31, 2024 |
-| FR 4.3      | Verify album artwork display                       | UI        | Shivaram Reddy Palla   | November 1, 2024  |
+| FR 4.3      | Verify album artwork display                       | UI        | Shivaram Reddy Palla   | November 21, 2024  |
 
 ### 5. Playlist Creation and Management
 
 | Requirement | Test Case Description                             | Test Type | Person Responsible    | Completed        |
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 5.1      | Test playlist creation functionality               | UI        | Srinadh Bokkisam       | November 2, 2024  |
-| FR 5.2      | Test playlist editing and reordering               | UI        | Rajkumar Chigurupati   | November 3, 2024  |
-| FR 5.3      | Test playlist sharing feature                      | API       | Sathvik Cheruku        | November 4, 2024  |
+| FR 5.1      | Test playlist creation functionality               | UI        | Srinadh Bokkisam       | November 22, 2024  |
+| FR 5.2      | Test playlist editing and reordering               | UI        | Rajkumar Chigurupati   | November 23, 2024  |
+| FR 5.3      | Test playlist sharing feature                      | API       | Sathvik Cheruku        | November 24, 2024  |
 
 ### 6. Social Interaction
 
 | Requirement | Test Case Description                             | Test Type | Person Responsible     | Completed        |
 |-------------|----------------------------------------------------|-----------|------------------------|------------------|
-| FR 6.1      | Test following artists/friends                     | UI        | Sayendranadh Chowdary   | November 5, 2024  |
+| FR 6.1      | Test following artists/friends                     | UI        | Sayendranadh Chowdary   | November 25, 2024  |
 | FR 6.2      | Test sharing music and playlists                   | API       | Shivani Goud Pandula    | November 6, 2024  |
 
 ### 7. Personalized Recommendations
 
 | Requirement | Test Case Description                             | Test Type | Person Responsible    | Completed        |
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 7.1      | Verify personalized recommendations based on user behavior | API   | Shivaram Reddy Palla  | November 7, 2024  |
-| FR 7.2      | Verify curated playlists for genres                | API       | Sathvik Cheruku        | November 8, 2024  |
+| FR 7.1      | Verify personalized recommendations based on user behavior | API   | Shivaram Reddy Palla  | November 27, 2024  |
+| FR 7.2      | Verify curated playlists for genres                | API       | Sathvik Cheruku        | November 28, 2024  |
