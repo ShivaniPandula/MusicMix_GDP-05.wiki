@@ -90,54 +90,54 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 
 ### 1. User Authentication and Registration
 
-| Requirement (Test Case ID) | Test Case Description                            | Test Type | Person Responsible   | Completed        |
-|-------------|---------------------------------------------------|-----------|----------------------|------------------|
-| FR 1.1 (MM_001)      | Test user registration with valid input           | API       | Shivani Goud Pandula  | November 10, 2024 |
-| FR 1.1 (MM_002)     | Handle errors for incomplete registration fields  | Unit      | Shivaram Reddy Palla  |  November 11, 2024 |
-| FR 1.2  (MM_003)    | Verify login functionality with valid credentials | Unit       | Srinadh Bokkisam      |  November 11, 2024 |
-| FR 1.2  (MM_004)    | Test login with incorrect credentials             | Unit       | Sayendranadh Chowdary |  November 11, 2024 |
+| Requirement (Test Case ID) | Test Case Description                            | Test Type | Person Responsible   | Completed        |Test Case Sheet|
+|-------------|---------------------------------------------------|-----------|----------------------|------------------|------------------|
+| FR 1.1 (MM_001)      | Test user registration with valid input           | API       | Shivani Goud Pandula  | November 10, 2024 |[TestCase1](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%201.xlsx)|
+| FR 1.1 (MM_002)     | Handle errors for incomplete registration fields  | Unit      | Shivaram Reddy Palla  |  November 11, 2024 |[TestCase2](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%202.xlsx)|
+| FR 1.2  (MM_003)    | Verify login functionality with valid credentials | Unit       | Srinadh Bokkisam      |  November 11, 2024 |[Testcase3](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%203.xlsx)
+| FR 1.2  (MM_004)    | Test login with incorrect credentials             | Unit       | Sayendranadh Chowdary |  November 11, 2024 |[TestCase4](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%204.xlsx)|
 
 ### 2. Password Reset
 
-| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |
-|-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 2.1   (MM_005)   | Test secure password reset functionality           | Unit      | Sathvik Cheruku        | November 18, 2024 |
-| FR 2.2    (MM_006)  | Validate email sending for password reset          | API       | Sayendranadh Chowdary  | November 18, 2024 |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |Test Case Sheet|
+|-------------|----------------------------------------------------|-----------|-----------------------|------------------|-------------|
+| FR 2.1   (MM_005)   | Test secure password reset functionality           | Unit      | Sathvik Cheruku        | November 18, 2024 |[TestCase5](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%205.xlsx)|
+| FR 2.2    (MM_006)  | Validate email sending for password reset          | API       | Sayendranadh Chowdary  | November 18, 2024 |[TestCase6](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%206.xlsx)|
 
 ### 3. User Profile Management
 
-| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible   | Completed        |
-|-------------|----------------------------------------------------|-----------|----------------------|------------------|
-| FR 3.1   (MM_007)   | Test profile creation and updating                 | Unit      | Shivani Goud Pandula  | November 27, 2024 |
-| FR 3.2   (MM_008)   | Test editing of personal information               | Unit        | Rajkumar Chigurupati  | November 28, 2024 |
-| FR 3.3    (MM_009)  | Verify profile picture upload functionality        | API        | Srinadh Bokkisam      | November 29, 2024 |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible   | Completed        |Test Case Sheet|
+|-------------|----------------------------------------------------|-----------|----------------------|------------------|-------------|
+| FR 3.1   (MM_007)   | Test profile creation and updating                 | Unit      | Shivani Goud Pandula  | November 27, 2024 |[TestCase7](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%207.xlsx)|
+| FR 3.2   (MM_008)   | Test editing of personal information               | Unit        | Rajkumar Chigurupati  | November 28, 2024 |[TestCase8](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%208.xlsx)|
+| FR 3.3    (MM_009)  | Verify profile picture upload functionality        | API        | Srinadh Bokkisam      | November 29, 2024 |[TestCase9](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%209.xlsx)|
 
 ### 4. Music Discovery and Playback
 
-| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |
-|-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 4.1    (MM_010)  | Test music library access                          | API       | Sayendranadh Chowdary  | November 30, 2024 |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |Test Case Sheet|
+|-------------|----------------------------------------------------|-----------|-----------------------|------------------|-------------|
+| FR 4.1    (MM_010)  | Test music library access                          | API       | Sayendranadh Chowdary  | November 30, 2024 |[TestCase10](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2010.xlsx)|
 
 
 ### 5. Playlist Creation and Management
 
-| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |
-|-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 5.1   (MM_011)   | Test playlist creation functionality               | Unit        | Srinadh Bokkisam       | November 22, 2024  |
-| FR 5.2  (MM_012)   | Test playlist editing                              | Unit        | Rajkumar Chigurupati   | November 23, 2024  |
-| FR 5.3   (MM_013)   | Test playlist sharing feature                      | API       | Sathvik Cheruku        | November 24, 2024  |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |Test Case Sheet|
+|-------------|----------------------------------------------------|-----------|-----------------------|------------------|-------------|
+| FR 5.1   (MM_011)   | Test playlist creation functionality               | Unit        | Srinadh Bokkisam       | November 22, 2024  |[TestCase11](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2011.xlsx)|
+| FR 5.2  (MM_012)   | Test playlist editing                              | Unit        | Rajkumar Chigurupati   | November 23, 2024  |[TestCase12](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2012.xlsx)|
+| FR 5.3   (MM_013)   | Test playlist sharing feature                      | API       | Sathvik Cheruku        | November 24, 2024  |[TestCase13](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2013.xlsx)|
 
 ### 6. Social Interaction
 
-| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible     | Completed        |
-|-------------|----------------------------------------------------|-----------|------------------------|------------------|
-| FR 6.1   (MM_014)   | Test following artists                             | API        | Sayendranadh Chowdary   | November 25, 2024  |
-| FR 6.2    (MM_015)  | Test sharing music                                 | API       | Shivani Goud Pandula    | November 26, 2024  |
-| FR 6.3     (MM_016) | Test sharing like/dislike                                 | API       | Shivani Goud Pandula    | November 27, 2024  |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible     | Completed        |Test Case Sheet|
+|-------------|----------------------------------------------------|-----------|------------------------|------------------|-------------|
+| FR 6.1   (MM_014)   | Test following artists                             | API        | Sayendranadh Chowdary   | November 25, 2024  |[TestCase14](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2014.xlsx)|
+| FR 6.2    (MM_015)  | Test sharing music                                 | API       | Shivani Goud Pandula    | November 26, 2024  |[TestCase15](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2015.xlsx)|
+| FR 6.3     (MM_016) | Test sharing like/dislike                                 | API       | Shivani Goud Pandula    | November 27, 2024  |[TestCase16](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2016.xlsx)|
 
 ### 7. Personalized Recommendations
 
-| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |
-|-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 7.1   (MM_017)   | Verify personalized recommendations based on user behavior | Unit   | Shivaram Reddy Palla  | November 27, 2024  |
-| FR 7.2   (MM_018)   | Verify curated playlists for genres                | API       | Sathvik Cheruku        | November 28, 2024  |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |Test Case Sheet|
+|-------------|----------------------------------------------------|-----------|-----------------------|------------------|-------------|
+| FR 7.1   (MM_017)   | Verify personalized recommendations based on user behavior | Unit   | Shivaram Reddy Palla  | November 27, 2024  |[TestCase17](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2017.xlsx)|
+| FR 7.2   (MM_018)   | Verify curated playlists for genres                | API       | Sathvik Cheruku        | November 28, 2024  |[TestCase18](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2018.xlsx)|
