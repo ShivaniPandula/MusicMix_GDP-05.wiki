@@ -11,12 +11,12 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 
 | **Feature Description**             | **List of Functional Requirements**                                           |
 | ----------------------------------- | ----------------------------------------------------------------------------- |
-| User Authentication and Registration | FR 1.1 (User registration), FR 1.2 (User login), FR 1.3 (Remember Me option)   |
+| User Authentication and Registration | FR 1.1 (User registration), FR 1.2 (User login)  |
 | Password Reset                      | FR 2.1 (Secure password reset), FR 2.2 (Password reset email)                 |
 | User Profile Management             | FR 3.1 (Create/update profiles), FR 3.2 (Edit personal information), FR 3.3 (Upload profile picture) |
-| Music Discovery and Playback        | FR 4.1 (Access music library), FR 4.2 (Playback controls), FR 4.3 (View additional track details) |
+| Music Discovery and Playback        | FR 4.1 (Access music library) |
 | Playlist Creation and Management    | FR 5.1 (Create/edit playlists), FR 5.2 (Reorder/delete playlists), FR 5.3 (Share playlists) |
-| Social Interaction                  | FR 6.1 (Follow artists and friends), FR 6.2 (Share music and playlists)       |
+| Social Interaction                  | FR 6.1 (Follow artists and friends), FR 6.2 (Share music and playlists)  ,FR 6.3 (sharing like/dislike)    |
 | Personalized Recommendations        | FR 7.1 (Receive personalized recommendations), FR 7.2 (Curated playlists and genre-based recommendations) |
 
 ## 4. Features Not to be Tested
