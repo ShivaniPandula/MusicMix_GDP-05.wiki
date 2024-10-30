@@ -90,54 +90,54 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 
 ### 1. User Authentication and Registration
 
-| Requirement | Test Case Description                            | Test Type | Person Responsible   | Completed        |
+| Requirement (Test Case ID) | Test Case Description                            | Test Type | Person Responsible   | Completed        |
 |-------------|---------------------------------------------------|-----------|----------------------|------------------|
-| FR 1.1      | Test user registration with valid input           | API       | Shivani Goud Pandula  | November 10, 2024 |
-| FR 1.1      | Handle errors for incomplete registration fields  | Unit      | Shivaram Reddy Palla  |  November 11, 2024 |
-| FR 1.2      | Verify login functionality with valid credentials | Unit       | Srinadh Bokkisam      |  November 11, 2024 |
-| FR 1.2      | Test login with incorrect credentials             | Unit       | Sayendranadh Chowdary |  November 11, 2024 |
+| FR 1.1 (MM_001)      | Test user registration with valid input           | API       | Shivani Goud Pandula  | November 10, 2024 |
+| FR 1.1 (MM_002)     | Handle errors for incomplete registration fields  | Unit      | Shivaram Reddy Palla  |  November 11, 2024 |
+| FR 1.2  (MM_003)    | Verify login functionality with valid credentials | Unit       | Srinadh Bokkisam      |  November 11, 2024 |
+| FR 1.2  (MM_004)    | Test login with incorrect credentials             | Unit       | Sayendranadh Chowdary |  November 11, 2024 |
 
 ### 2. Password Reset
 
-| Requirement | Test Case Description                             | Test Type | Person Responsible    | Completed        |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 2.1      | Test secure password reset functionality           | Unit      | Sathvik Cheruku        | November 18, 2024 |
-| FR 2.2      | Validate email sending for password reset          | API       | Sayendranadh Chowdary  | November 18, 2024 |
+| FR 2.1   (MM_005)   | Test secure password reset functionality           | Unit      | Sathvik Cheruku        | November 18, 2024 |
+| FR 2.2    (MM_006)  | Validate email sending for password reset          | API       | Sayendranadh Chowdary  | November 18, 2024 |
 
 ### 3. User Profile Management
 
-| Requirement | Test Case Description                             | Test Type | Person Responsible   | Completed        |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible   | Completed        |
 |-------------|----------------------------------------------------|-----------|----------------------|------------------|
-| FR 3.1      | Test profile creation and updating                 | Unit      | Shivani Goud Pandula  | November 27, 2024 |
-| FR 3.2      | Test editing of personal information               | Unit        | Rajkumar Chigurupati  | November 28, 2024 |
-| FR 3.3      | Verify profile picture upload functionality        | API        | Srinadh Bokkisam      | November 29, 2024 |
+| FR 3.1   (MM_007)   | Test profile creation and updating                 | Unit      | Shivani Goud Pandula  | November 27, 2024 |
+| FR 3.2   (MM_008)   | Test editing of personal information               | Unit        | Rajkumar Chigurupati  | November 28, 2024 |
+| FR 3.3    (MM_009)  | Verify profile picture upload functionality        | API        | Srinadh Bokkisam      | November 29, 2024 |
 
 ### 4. Music Discovery and Playback
 
-| Requirement | Test Case Description                             | Test Type | Person Responsible    | Completed        |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 4.1      | Test music library access                          | API       | Sayendranadh Chowdary  | November 30, 2024 |
+| FR 4.1    (MM_010)  | Test music library access                          | API       | Sayendranadh Chowdary  | November 30, 2024 |
 
 
 ### 5. Playlist Creation and Management
 
-| Requirement | Test Case Description                             | Test Type | Person Responsible    | Completed        |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 5.1      | Test playlist creation functionality               | Unit        | Srinadh Bokkisam       | November 22, 2024  |
-| FR 5.2      | Test playlist editing                              | Unit        | Rajkumar Chigurupati   | November 23, 2024  |
-| FR 5.3      | Test playlist sharing feature                      | API       | Sathvik Cheruku        | November 24, 2024  |
+| FR 5.1   (MM_011)   | Test playlist creation functionality               | Unit        | Srinadh Bokkisam       | November 22, 2024  |
+| FR 5.2  (MM_012)   | Test playlist editing                              | Unit        | Rajkumar Chigurupati   | November 23, 2024  |
+| FR 5.3   (MM_013)   | Test playlist sharing feature                      | API       | Sathvik Cheruku        | November 24, 2024  |
 
 ### 6. Social Interaction
 
-| Requirement | Test Case Description                             | Test Type | Person Responsible     | Completed        |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible     | Completed        |
 |-------------|----------------------------------------------------|-----------|------------------------|------------------|
-| FR 6.1      | Test following artists                             | API        | Sayendranadh Chowdary   | November 25, 2024  |
-| FR 6.2      | Test sharing music                                 | API       | Shivani Goud Pandula    | November 26, 2024  |
-| FR 6.3      | Test sharing like/dislike                                 | API       | Shivani Goud Pandula    | November 27, 2024  |
+| FR 6.1   (MM_014)   | Test following artists                             | API        | Sayendranadh Chowdary   | November 25, 2024  |
+| FR 6.2    (MM_015)  | Test sharing music                                 | API       | Shivani Goud Pandula    | November 26, 2024  |
+| FR 6.3     (MM_016) | Test sharing like/dislike                                 | API       | Shivani Goud Pandula    | November 27, 2024  |
 
 ### 7. Personalized Recommendations
 
-| Requirement | Test Case Description                             | Test Type | Person Responsible    | Completed        |
+| Requirement (Test Case ID)| Test Case Description                             | Test Type | Person Responsible    | Completed        |
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|
-| FR 7.1      | Verify personalized recommendations based on user behavior | Unit   | Shivaram Reddy Palla  | November 27, 2024  |
-| FR 7.2      | Verify curated playlists for genres                | API       | Sathvik Cheruku        | November 28, 2024  |
+| FR 7.1   (MM_017)   | Verify personalized recommendations based on user behavior | Unit   | Shivaram Reddy Palla  | November 27, 2024  |
+| FR 7.2   (MM_018)   | Verify curated playlists for genres                | API       | Sathvik Cheruku        | November 28, 2024  |
