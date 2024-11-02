@@ -30,3 +30,4 @@
 ### **[Iteration Plan: Week 10](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Iteration-Plan-%E2%80%90-Week-10)**
 ### **[Test Plan](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Test-Plan-for-MusicMix-Application)**
 ### **[Test Plan Updated](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Test-Plan-for-MusicMix-Application%E2%80%90-Updated)**
+### **[Developer Documentation](https://github.com/ShivaniPandula/MusicMix_GDP-05/wiki/Developer-Documentation)**
