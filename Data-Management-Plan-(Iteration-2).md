@@ -5,7 +5,7 @@ Summary of Data to Store:
 | Field           | Description                                   |
 |-----------------|-----------------------------------------------|
 | User ID         | Unique identifier for each user.              |
-| Song ID         | Unique identifier for each song               |
+| Music ID         | Unique identifier for each Music               |
 | Username        | User's chosen username for the platform.      |
 | Email           | User's email address for communication/login. |
 | Password        | Hashed and salted password for authentication.|
@@ -20,16 +20,16 @@ Summary of Data to Store:
 | User ID         | Foreign key linking to the playlist creator.|
 | Details         | Details of the Playlist.                   |
 
-### Song Data
+### Music Data
 | Field           | Description                                     |
 |-----------------|-------------------------------------------------|
-| Song ID         | Unique identifier for each song.                |
-| Song Name       | Name of the song.                               |
-| Album ID        | Foreign key linking to the album the song belongs to.|
-| Artist ID       | Foreign key linking to the artist who performed the song.|
-| Genre           | Genre classification of the song.               |
-| Lyrics          | Text containing the lyrics of the song.         |
-| Duration        | Length of the song in seconds.                  |
+| Music ID         | Unique identifier for each Music.                |
+| Music Name       | Name of the Music.                               |
+| Album ID        | Foreign key linking to the album the Music belongs to.|
+| Artist ID       | Foreign key linking to the artist who performed the Music.|
+| Genre           | Genre classification of the Music.               |
+| Lyrics          | Text containing the lyrics of the Music.         |
+| Duration        | Length of the Music in seconds.                  |
 
 ### Album Data
 | Field           | Description                                     |
@@ -52,11 +52,11 @@ Summary of Data to Store:
 | User Name       | Username of the admin user.                  |
 | Password        | Hashed and salted password for authentication.|
 
-### Song Artist
+### Music Artist
 | Field           | Description                                   |
 | ----------------|-----------------------------------------------|
-| Song Artist ID  |Unique identifier for each song Artist.         |
-| Song ID         |Unique identifier for each song.                |
+| Music Artist ID  |Unique identifier for each Music Artist.         |
+| Music ID         |Unique identifier for each Music.                |
 | Artist ID       |Unique identifier for each Artist.              |
 
 ### Album Artist
@@ -66,11 +66,11 @@ Summary of Data to Store:
 | Album ID        | Unique Identifier for each album.              |
 | Artist ID       | Unique identifier for each Artist.             |
 
-### Song Play List
+### Music Play List
 | Field           | Description                                    |
 | ---------------| ------------------------------------------------|
-| Song Play List ID | Unique identifier for the song playlist.  |
-| Song ID         | Unique identifier for each song.               |
+| Music Play List ID | Unique identifier for the Music playlist.  |
+| Music ID         | Unique identifier for each Music.               |
 | Play List ID    | Unique identifier for each playlist.           |
 
 ### Feedback 
@@ -89,25 +89,25 @@ Summary of Data to Store:
 - One-to-Many relationship: One user can have multiple playlists.
 - Foreign key: User ID in the Playlist table.
 
-## User - Song
-- Many- to-one relationship: Many Users can have single song.
+## User - Music
+- Many- to-one relationship: Many Users can have single Music.
 
-## Playlist - SongPlayList
-- one-to-Many relationship: A playlist can contain multiple songs, and a song can belong to multiple playlists.
+## Playlist - MusicPlayList
+- one-to-Many relationship: A playlist can contain multiple Musics, and a Music can belong to multiple playlists.
 
-## Song - SongPlayList
- - One-to-Many relationship: A song can be in multiple SongPlayList and a Song can belong 
+## Music - MusicPlayList
+ - One-to-Many relationship: A Music can be in multiple MusicPlayList and a Music can belong 
 
-## Song - Album
-- Many-to-One relationship: Many songs can belong to one album.
-- Foreign key: Album ID in the Song table.
+## Music - Album
+- Many-to-One relationship: Many Musics can belong to one album.
+- Foreign key: Album ID in the Music table.
 
-## Song - SongArtist
-- One-to-Many relationship: Many songs can be performed by one artist.
-- Foreign key: Artist ID in the Song table.
+## Music - MusicArtist
+- One-to-Many relationship: Many Musics can be performed by one artist.
+- Foreign key: Artist ID in the Music table.
 
-## Artist - SongArtist
-- One-to-Many relationship: An Artist can Sing many Songs.
+## Artist - MusicArtist
+- One-to-Many relationship: An Artist can Sing many Musics.
 
 ## Album - AlbumArtist
 - One-to-Many relationship: One album can be created by Many artist.
