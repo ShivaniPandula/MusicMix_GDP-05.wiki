@@ -81,7 +81,7 @@ Summary of Data to Store:
 |User Id          | Foreign key linking to the User.    |
 
 
-![Er Diagram iteration 2 new](https://github.com/ShivaniPandula/MusicMix_GDP-05/assets/143038757/c41db4fa-0df9-43ef-a353-5483673af36b)
+![Er Diagram iteration 2 new](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/Er%20Diagram%20iteration%202%20new.jpg)
 
 # Relationships
 
