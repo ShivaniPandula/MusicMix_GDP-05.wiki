@@ -64,8 +64,8 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 
 ### 4. Playlist Creation and Management Testing
 
-- **How it will be tested**: Creating, editing, reordering, and sharing playlists.
-- **Test Cases**: Playlist creation, editing, and sharing.
+- **How it will be tested**: Creating, editing, reordering, and deleting playlists.
+- **Test Cases**: Playlist creation, editing, and deleting.
 - **Pass/Fail Criteria**: Playlists should be created, managed, and shared without issues.
 
 ### 5. Social Interaction Testing
@@ -125,7 +125,7 @@ MusicMix is a comprehensive music streaming platform designed to provide users w
 |-------------|----------------------------------------------------|-----------|-----------------------|------------------|-------------|
 | FR 5.1   (MM_011)   | Test playlist creation functionality               | Unit        | Srinadh Bokkisam       | November 22, 2024  |[TestCase11](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2011.xlsx)|
 | FR 5.2  (MM_012)   | Test playlist editing                              | Unit        | Rajkumar Chigurupati   | November 23, 2024  |[TestCase12](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2012.xlsx)|
-| FR 5.3   (MM_013)   | Test playlist sharing feature                      | Unit       | Sathvik Cheruku        | November 24, 2024  |[TestCase13](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2013.xlsx)|
+| FR 5.3   (MM_013)   | Test playlist deleting feature                      | Unit       | Sathvik Cheruku        | November 24, 2024  |[TestCase13](https://github.com/ShivaniPandula/MusicMix_GDP-05/blob/main/TestCases/Test%20Case%2013.xlsx)|
 
 ### 6. Social Interaction
 
